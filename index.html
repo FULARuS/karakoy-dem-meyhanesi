@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Karaköy Dem Meyhanesi — Meze, fish and a Golden Horn sunset</title>
+<meta name="description" content="Meyhane on Fermeneciler Caddesi with a rooftop terrace over the Golden Horn. Meze, grilled fish, rakı, and a fish-wrap counter downstairs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+:root{--bg:#140e16;--bg-alt:#1c1420;--fg:#f8ede4;--muted:#b9a9b0;--card:#211826;--line:rgba(248,237,228,.12);--accent:#ff8a4c;--on-accent:#1d0d06;--accent-soft:rgba(255,138,76,.14);--nav-bg:rgba(20,14,22,.86);--radius:20px;--font-display:'DM Serif Display',Georgia,serif;--font-body:'Outfit',system-ui,sans-serif;--display-weight:400;--display-tracking:-.01em}
+.hero{--hero-overlay:linear-gradient(180deg,rgba(20,14,22,.45),rgba(20,14,22,.05) 40%,rgba(20,14,22,.92))}
+.hero h1{max-width:13ch;font-size:clamp(46px,7vw,100px)}
+.hl-accent{color:var(--accent)}
+.brand b{color:var(--accent)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{border-radius:var(--radius);overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.feat .ph{aspect-ratio:4/3;overflow:hidden}
+.feat .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.feat:hover .ph img{transform:scale(1.06)}
+.feat-body{padding:26px}
+.feat h3{font-size:26px}
+.feat p{color:var(--muted);font-size:15.5px;margin-top:8px}
+.item-name small{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
+.review-feature{--feature-bg:linear-gradient(135deg,#ff8a4c,#d9467a);--feature-fg:#1d0d06}
+.chat{--bubble-in:#2c2131}
+.marquee{background:var(--accent);color:var(--on-accent);border:0}
+.marquee-track span::after{color:var(--on-accent)}
+
+@media(max-width:960px){.feats{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-phone="905345826444" data-hours='["13:00-00:30", "13:00-00:30", "13:00-00:30", "13:00-00:30", "13:00-02:00", "13:00-02:00", "13:00-00:30"]'>
+
+<header class="nav">
+  <div class="container">
+    <a href="#top" class="brand">Dem <b>Meyhanesi</b><small>Karaköy · rooftop meyhane</small></a>
+    <nav class="nav-links">
+      <a href="#about" data-i18n="nav.about">The terrace</a>
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+      <a href="#visit" data-i18n="nav.visit">Find us</a>
+    </nav>
+    <div class="lang"><button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ru">RU</button><button data-lang="ar">AR</button></div>
+    <a class="btn btn-primary btn-sm btn-nav" data-wa="main"><i data-icon="wa"></i><span data-i18n="cta.main.short">Book a table</span></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-media"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLc8yOEkRT_lrRmIbXqB4OECgnHvfzKBZynb9GIsQ2AHaCYPzsmDdI1j66f23hUx2__Itk2XnIFTACujxkhFsM_LIJ3nDaSqkJ7uoQStbH9L90GSN_PWHhtPQiOoexMhp9Hq_N4=w2200" alt="Sunset over the Golden Horn from the Dem Meyhanesi terrace"></div>
+  <div class="container hero-content">
+    <span data-i18n="hero.eyebrow" class="eyebrow">Fermeneciler Caddesi · Karaköy</span>
+    <h1 data-i18n="hero.h1" style="margin-top:20px">Meze, rakı and the <span class="hl-accent">Golden Horn</span> at sunset.</h1>
+    <p data-i18n="hero.lead" class="lead">Upstairs, a terrace that looks straight across the water at Süleymaniye. Downstairs, a grill turning out fish wraps for people walking past. In between, a lot of small plates and a lot of rakı.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" data-wa="main"><i data-icon="wa"></i><span data-i18n="cta.main">Book a window table</span></a>
+      <a class="btn btn-ghost" href="#menu"><span data-i18n="cta.menu">See the menu</span><i data-icon="arrow"></i></a>
+    </div>
+    <div class="hero-meta">
+      <span class="pill"><span class="stars" data-stars="4"></span> 4.1 · <span data-i18n="hero.reviews">629 Google reviews</span></span>
+      <span class="pill"><i data-icon="sun"></i><span data-i18n="hero.pill2">Rooftop terrace</span></span>
+      <span class="pill" data-status></span>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Meze</span><span>Rakı</span><span>Golden Horn view</span><span>Grilled fish</span><span>Shrimp güveç</span><span>Fish wrap</span><span>Sunset terrace</span><span>Meze</span><span>Rakı</span><span>Golden Horn view</span><span>Grilled fish</span><span>Shrimp güveç</span><span>Fish wrap</span><span>Sunset terrace</span></div></div>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="about.eyebrow" class="eyebrow">Why people come up here</span><h2 data-i18n="about.h2">A meyhane with a view you don't get every day</h2><p data-i18n="about.p">The window tables go first, especially around sunset. If you want one, message us a couple of hours ahead.</p></div>
+    <div class="feats"><article class="feat reveal d0"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLem7zOb-HAdDrqBADgDX4VePBR0AQSTpgmdKvNVFP0Qb-ern5eMXu0NXdQ_kDuMnzy1-zzmlrk05u72_8g_yBfUr2AE6TH11R3Zni0P3pJphCWTybEUa1oZJ0wdR5E6S5WSdfTE5g=w900" alt="Golden Horn and Süleymaniye from the terrace" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.1h">The view</h3><p data-i18n="f.1p">The Golden Horn, the old city and the ferries, right in front of your table. Seagulls sometimes land close. Most people don't mind.</p></div></article><article class="feat reveal d1"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLetsqtFhszLXECmXJ4rVM3iowR2xK-7bXuJAWm1JT-Xll62JHbpEKENcjtyXqykg_APN6eG36EPXa-P9laM9p19iROOnvEwdRhscxqClwxdfjVr8ElLWdZU_oxp2633AuIillqk34h9xJJT=w900" alt="Grilled fish plate" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.2h">Meze and fish</h3><p data-i18n="f.2p">Cold meze from the tray, then whatever fish is good today: sea bass, anchovies, horse mackerel, or shrimp baked in clay.</p></div></article><article class="feat reveal d2"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLflGX-mMiINviTc5M77Mgs8VHUuKcToQU52W3OfyshZHXI-pvQD6uzxzuYQxxNBs_vxj7FQAWVEcQTLS7_gOHWkiVSbySnqAcamwqAVZjbHRLTLznJwwHw9h7vPEgoA_s1Mv5IAO_HJSG19=w900" alt="Fish on the grill downstairs" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.3h">The grill downstairs</h3><p data-i18n="f.3p">Fish in lavash straight off the street-side grill. One guest wrote that it was worth standing in line for.</p></div></article></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container chat-wrap">
+    <div class="section-head reveal"><span data-i18n="chat.eyebrow" class="eyebrow">Before you come</span><h2 data-i18n="chat.h2">What people ask us</h2><p data-i18n="chat.p">The usual questions, answered the way we'd answer on WhatsApp.</p></div>
+    <div class="chat reveal d2">
+      <div class="chat-head"><span class="av">DM</span><div><b>Karaköy Dem Meyhanesi</b><small data-i18n="chat.st">on WhatsApp</small></div></div>
+      <div class="chat-body"><div class="msg in"><span data-i18n="q1">Can we get a window table for sunset tonight?</span><i>16:02</i></div><div class="msg out"><span data-i18n="a1">Write the time and how many of you. If a window table is free we'll hold it, if not we'll seat you as close as we can.</span><i>16:05</i></div><div class="msg in"><span data-i18n="q2">Is there a service charge?</span><i>18:40</i></div><div class="msg out"><span data-i18n="a2">Ask your waiter and they'll tell you before you order. No surprises at the end.</span><i>18:41</i></div><div class="msg in"><span data-i18n="q3">Can I just grab a fish wrap?</span><i>12:15</i></div><div class="msg out"><span data-i18n="a3">Sure, the grill is downstairs on the street. No table needed.</span><i>12:17</i></div><div class="msg in"><span data-i18n="q4">We're celebrating a birthday, 10 people</span><i>21:30</i></div><div class="msg out"><span data-i18n="a4">Send the date and time. We'll set up a long table and sort the meze with you in advance.</span><i>21:31</i></div></div>
+      <div class="chat-foot"><span data-i18n="chat.foot">Your question…</span><a class="btn btn-wa btn-sm" data-wa="main"><i data-icon="wa"></i><span data-i18n="chat.send">Ask on WhatsApp</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="container" data-tabs>
+    <div class="section-head reveal"><span data-i18n="menu.eyebrow" class="eyebrow">Menu</span><h2 data-i18n="menu.h2">Small plates first, fish after</h2><p data-i18n="menu.p">The full printed menu with prices is at the table. Ask on WhatsApp and we'll send it.</p></div>
+    <div class="tabs reveal"><button class="tab active" data-tab="m0">Meze</button><button class="tab" data-tab="m1">Fish &amp; seafood</button><button class="tab" data-tab="m2">Downstairs</button><button class="tab" data-tab="m3">Drinks</button></div>
+    <div class="panel active" data-panel="m0"><div class="item"><div class="item-top"><span class="item-name">Soğuk mezeler<small>Cold meze from the tray</small></span></div><p class="item-desc">Pick at the table, a little of everything.</p></div><div class="item"><div class="item-top"><span class="item-name">Girit ezmesi<small>Cretan cheese dip</small></span></div><p class="item-desc">Guests mention it by name.</p></div><div class="item"><div class="item-top"><span class="item-name">Balık kokoreç<small>Fish kokoreç</small></span></div></div></div><div class="panel" data-panel="m1"><div class="item"><div class="item-top"><span class="item-name">Izgara levrek / çipura<small>Grilled sea bass / sea bream</small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Hamsi tava<small>Fried anchovies</small></span></div><p class="item-desc">When in season.</p></div><div class="item"><div class="item-top"><span class="item-name">İstavrit<small>Horse mackerel</small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Karides güveç<small>Shrimp casserole</small></span></div><p class="item-desc">Baked in a clay dish.</p></div></div><div class="panel" data-panel="m2"><div class="item"><div class="item-top"><span class="item-name">Balık dürüm<small>Fish wrap</small></span></div><p class="item-desc">From the grill counter on the street. Sometimes there&#x27;s a queue, and it moves fast.</p></div></div><div class="panel" data-panel="m3"><div class="item"><div class="item-top"><span class="item-name">Rakı<small>Glass or bottle</small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Bira · Şarap<small>Beer · Wine</small></span></div></div></div>
+    <p class="menu-note"><i data-icon="chat"></i><span data-i18n="menu.note">The catch changes with the season. Ask what came in today.</span></p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="gal.eyebrow" class="eyebrow">Gallery</span><h2 data-i18n="gal.h2">From guests' cameras</h2></div>
+    <div class="gallery reveal" style="columns:3 260px"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLc0qzCqy4YyOu8_7EyJqoCJzygDWja6i27VuFyLbNsxnHUN7gSvr5GojsMgpXLNrdBD-7-8bZcRCl2FTUZH3JF7ZQGyITsGE4d8P-t6OMdhBcMGnCodBOeLB32S1FY-ww1iWTHw7ioVM_u5=w800" alt="Karaköy Dem Meyhanesi" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLf_C-Zujeg8EYPvVt8QcRmW5VeusPTpH-9RMnNq9lfb_JDrdEIuSyBRUdFzPjYawziuDLjjxe0bw51B4WKzk8BMeBlUgFwzsoPOFyKyTIuEPvT_MHzyB_cIzJTiWIEn2sSARkB6CqvrQB0=w800" alt="Karaköy Dem Meyhanesi" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfNrRsH3JbuZMxLQMVwn5VekLSpbo4PMFB1bMKGZGU8Jsk6byUmdJEK60J3lZVg3TM29mQKGfTPFdD3qz62lhs6ofmZg-OSq1xqTRNIRlObWl9_omyIaCpS0hT9fbqA2dYirT6Z=w800" alt="Karaköy Dem Meyhanesi" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLf7rD1xHt6dzuVI11sZt9cf8BfEMSaVV7sT2JiC8bAyrvkR6gKqSoYJXYffQfNmNmxGrufc6AipOLdY7M3zVej666zx5j1fB0tFKaKobAdOuvG_BpzbQSj9uehG0cArTnj47CivuQ=w800" alt="Karaköy Dem Meyhanesi" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLe52JrowlLIZ8h7cEBKd4-_IrJFU5KswWtTjk8PQ2wS-5GGQKakCM4obOq-7nnt1ydMN963UQ4GomShlGa-nDx9aC3fPjxlqM8FBU1fjajeiU5rIAx2GanoAJ1GltxJqWBuYFhRFQ=w800" alt="Karaköy Dem Meyhanesi" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="rev.eyebrow" class="eyebrow">Guests about us</span><h2 data-i18n="rev.h2">“The best meze in Karaköy”</h2><p data-i18n="rev.p">Real Google reviews. If a guest wrote in another language, we translated it.</p></div>
+    <div class="reviews-top">
+      <div class="review-feature reveal">
+        <blockquote data-i18n="rv.1">“I'd say this is the best tavern in Karaköy. The meze are indescribably good, really excellent. Whoever the cooks are, they're doing a great job. The fish is delicious too.”</blockquote>
+        <footer><span class="avatar" style="background:rgba(0,0,0,.15);color:inherit">M</span><span>Mayk K.<span class="meta" style="color:inherit;opacity:.8">★★★★★ · <span data-i18n="from.de">Google</span></span></span></footer>
+      </div>
+      <div class="score reveal d2">
+        <div style="display:flex;align-items:center;gap:14px"><span class="score-big">4.1</span><span><span class="stars" data-stars="4"></span><span data-i18n="hero.reviews" class="meta">629 Google reviews</span></span></div>
+        <div class="bars"><div class="bar">5<i><b data-w="100"></b></i>361</div><div class="bar">4<i><b data-w="38"></b></i>138</div><div class="bar">3<i><b data-w="13"></b></i>46</div><div class="bar">2<i><b data-w="7"></b></i>24</div><div class="bar">1<i><b data-w="17"></b></i>60</div></div>
+        <p class="meta" style="margin-bottom:12px" data-i18n="rev.topics">What guests mention most</p>
+        <div class="chips"><span class="chip"><span data-i18n="ch.1">terrace</span><em>6</em></span><span class="chip"><span data-i18n="ch.2">Golden Horn view</span><em>5</em></span><span class="chip"><span data-i18n="ch.3">venue view</span><em>4</em></span><span class="chip"><span data-i18n="ch.4">fish kokoreç</span><em>2</em></span><span class="chip"><span data-i18n="ch.5">fried anchovies</span><em>2</em></span><span class="chip"><span data-i18n="ch.6">shrimp casserole</span><em>2</em></span></div>
+        <a class="g-link" href="https://www.google.com/maps/search/?api=1&query=Karak%C3%B6y%20Dem%20Meyhanesi" target="_blank" rel="noopener"><i data-icon="google"></i><span data-i18n="rev.all">All reviews on Google</span><i data-icon="arrow"></i></a>
+      </div>
+    </div>
+    <div class="review-grid"><article class="review reveal d0"><div class="stars" data-stars="5"></div><p data-i18n="rv.2">Truly delicious fish in lavash. <span class="hl">It was definitely worth standing in line.</span> The queue isn't always there, you just need to pick the right moment.</p><footer><span class="avatar">I</span><span>Irene G.<span class="meta" data-i18n="from.en">Google</span></span></footer></article><article class="review reveal d1"><div class="stars" data-stars="5"></div><p data-i18n="rv.3">Super! <span class="hl">You can see the Bosphorus from the window.</span> It's lovely to eat on the upper terrace. If you're not afraid of seagulls landing close, you'll like it.</p><footer><span class="avatar">L</span><span>Larysa L.<span class="meta" data-i18n="from.ru">Google</span></span></footer></article><article class="review reveal d2"><div class="stars" data-stars="5"></div><p data-i18n="rv.4">The staff are <span class="hl">exceptionally friendly and attentive</span>, fair prices, no rip-off. The food is really tasty!</p><footer><span class="avatar">M</span><span>Michi L.<span class="meta" data-i18n="from.de">Google</span></span></footer></article><article class="review reveal d0"><div class="stars" data-stars="5"></div><p data-i18n="rv.5">We were looking for a rooftop with a sunset view and found Dem. <span class="hl">Book a couple of hours ahead</span> if you want a table by the window.</p><footer><span class="avatar">K</span><span>Krzysztof C.<span class="meta" data-i18n="from.en">Google</span></span></footer></article></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div><h2 data-i18n="cta2.h">Sunset table for two, or a long one for ten?</h2><p data-i18n="cta2.p">Tell us the date, the time and how many. We'll hold the best seats we have.</p></div>
+      <a class="btn" style="background:var(--on-accent);color:var(--accent)" data-wa="group"><i data-icon="wa"></i><span data-i18n="cta.write">Message us</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="visit">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="visit.eyebrow" class="eyebrow">Find us</span><h2 data-i18n="visit.h2">Fermeneciler Caddesi 9</h2><p data-i18n="visit.p">In Karaköy by the fish market, a short walk from Galata Bridge.</p></div>
+    <div class="visit">
+      <div class="map reveal"><iframe title="Karaköy Dem Meyhanesi on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Karak%C3%B6y%20Dem%20Meyhanesi%2C%20Fermeneciler%20Cd.%20No%3A9%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul&z=17&output=embed"></iframe></div>
+      <div class="info reveal d2">
+        <h3>Karaköy Dem Meyhanesi</h3>
+        <div class="info-row"><i data-icon="pin"></i><span>Arap Cami, Fermeneciler Cd. No:9, 34421 Beyoğlu / İstanbul</span></div>
+        <div class="info-row"><i data-icon="phone"></i><a href="tel:+905345826444" dir="ltr">+90 534 582 64 44</a></div>
+        <div class="info-row"><i data-icon="clock"></i><span data-status></span></div>
+        <table class="hours"><tbody data-hours-table></tbody></table>
+        <div class="btns">
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Karak%C3%B6y%20Dem%20Meyhanesi%2C%20Fermeneciler%20Cd.%20No%3A9%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul" target="_blank" rel="noopener"><i data-icon="map"></i><span data-i18n="cta.route">Get directions</span></a>
+          <a class="btn btn-wa btn-sm" data-wa="main"><i data-icon="wa"></i>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <a href="#top" class="brand">Dem <b>Meyhanesi</b><small>Karaköy · rooftop meyhane</small></a>
+    <span>© <span data-year></span> Karaköy Dem Meyhanesi · Fermeneciler Cd. No:9, Karaköy</span>
+  </div>
+</footer>
+
+<nav class="mbar">
+  <a href="tel:+905345826444"><i data-icon="phone"></i><span data-i18n="m.call">Call</span></a>
+  <a class="wa" data-wa="main"><i data-icon="wa"></i>WhatsApp</a>
+  <a href="#visit"><i data-icon="pin"></i><span data-i18n="m.map">Map</span></a>
+</nav>
+
+<script src="i18n.js"></script>
+<script src="shared/site.js"></script>
+</body>
+</html>
