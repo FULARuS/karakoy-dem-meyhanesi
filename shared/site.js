@@ -167,7 +167,14 @@
     $$('.bar i b', e.target).forEach(b => { b.style.width = b.dataset.w + '%'; });
     io.unobserve(e.target);
   }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-  $$('.reveal').forEach(el => io.observe(el));
+  // ?static=1 shows everything at once (used by scripts/shot_site.py screenshots)
+  if (new URLSearchParams(location.search).has('static')) {
+    document.head.insertAdjacentHTML('beforeend', '<style>.hero{min-height:880px!important}</style>');
+    $$('.reveal').forEach(el => { el.classList.add('in'); el.style.transition = 'none'; });
+    $$('.bar i b').forEach(b => { b.style.width = b.dataset.w + '%'; });
+  } else {
+    $$('.reveal').forEach(el => io.observe(el));
+  }
 
   /* ---------- lightbox ---------- */
   const lb = document.createElement('div');
@@ -185,8 +192,9 @@
   $$('[data-lang]').forEach(b => b.addEventListener('click', () => apply(b.dataset.lang)));
   window.SITE = { waUrl, tr, get lang() { return lang; } };
 
-  let start = 'en';
-  try { start = localStorage.getItem('site-lang') || ''; } catch (e) {}
-  if (!start) { const nl = (navigator.language || 'en').slice(0, 2); start = ST[nl] ? nl : 'en'; }
-  apply(start);
+  // Every site opens in Turkish. Only an explicit ?lang=en|ru|ar in the link overrides it.
+  let start = 'tr';
+  const qp = new URLSearchParams(location.search).get('lang');
+  if (qp && ST[qp]) start = qp;
+  apply(ST[start] ? start : 'en');
 })();
